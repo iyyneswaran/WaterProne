@@ -9,6 +9,7 @@ export default {
     extend: {
       colors: {
         'brand-dark': '#0f172a',
+        'brand-panel': '#1e293b',
         'brand-primary': '#0ea5e9',
         'risk-low': '#22c55e',
         'risk-med': '#eab308',

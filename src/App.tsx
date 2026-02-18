@@ -3,7 +3,7 @@ import { useVillages, useSensorStream } from './hooks/useData';
 import { TRANSLATIONS, API_BASE_URL } from './constants';
 import { DashboardState, HealthReport, AlertRecord } from '../types';
 import ThreeBackground from './components/ThreeBackground';
-import { LayoutDashboard, Bell, Languages, PlayCircle, StopCircle, Moon, Sun, Menu } from 'lucide-react';
+import { Languages, PlayCircle, StopCircle, Moon, Sun } from 'lucide-react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 
