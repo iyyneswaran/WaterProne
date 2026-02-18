@@ -55,20 +55,21 @@ const wss = new WebSocketServer({ server, path: '/ws/sensor-stream' });
 
 wss.on('connection', (ws) => {
   console.log('Client connected to sensor stream');
-  
+
   const interval = setInterval(() => {
-    // Simulate reading
-    const randomSensor = sensors[Math.floor(Math.random() * sensors.length)];
-    const reading = {
-      sensorId: randomSensor.sensorId,
-      timestamp: new Date().toISOString(),
-      value: randomSensor.type === 'ph' ? 6.5 + Math.random() * 2 : Math.random() * 10, // Sim values
-      battery: Math.max(0, randomSensor.battery - 0.01)
-    };
-    
-    if (ws.readyState === ws.OPEN) {
-      ws.send(JSON.stringify(reading));
-    }
+    // Emit for ALL sensors every 2 seconds to ensure data flow
+    sensors.forEach(sensor => {
+      const reading = {
+        sensorId: sensor.sensorId,
+        timestamp: new Date().toISOString(),
+        value: sensor.type === 'ph' ? 6.5 + Math.random() * 2 : Math.random() * 10,
+        battery: Math.max(0, sensor.battery - 0.01)
+      };
+
+      if (ws.readyState === ws.OPEN) {
+        ws.send(JSON.stringify(reading));
+      }
+    });
   }, 2000); // 2 seconds
 
   ws.on('close', () => clearInterval(interval));
