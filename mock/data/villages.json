@@ -1,0 +1,70 @@
+[
+  {
+    "id": "v001",
+    "name": "Kovalam",
+    "name_ta": "கோவளம்",
+    "district": "Chengalpattu",
+    "lat": 12.7936,
+    "lng": 80.2524,
+    "dri": 45,
+    "geojson": {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.24, 12.78], [80.26, 12.78], [80.26, 12.80], [80.24, 12.80], [80.24, 12.78]]]
+      }
+    }
+  },
+  {
+    "id": "v002",
+    "name": "Mahabalipuram",
+    "name_ta": "மகாபலிபுரம்",
+    "district": "Chengalpattu",
+    "lat": 12.6208,
+    "lng": 80.1945,
+    "dri": 78,
+    "geojson": {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.18, 12.61], [80.21, 12.61], [80.21, 12.63], [80.18, 12.63], [80.18, 12.61]]]
+      }
+    }
+  },
+  {
+    "id": "v003",
+    "name": "Thiruporur",
+    "name_ta": "திருப்போரூர்",
+    "district": "Chengalpattu",
+    "lat": 12.7237,
+    "lng": 80.1866,
+    "dri": 25,
+    "geojson": {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.17, 12.71], [80.20, 12.71], [80.20, 12.73], [80.17, 12.73], [80.17, 12.71]]]
+      }
+    }
+  },
+  {
+    "id": "v004",
+    "name": "Kelambakkam",
+    "name_ta": "கேளம்பாக்கம்",
+    "district": "Chengalpattu",
+    "lat": 12.7865,
+    "lng": 80.2223,
+    "dri": 62,
+    "geojson": {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.21, 12.77], [80.23, 12.77], [80.23, 12.79], [80.21, 12.79], [80.21, 12.77]]]
+      }
+    }
+  }
+]

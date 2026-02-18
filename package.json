@@ -1,0 +1,48 @@
+{
+  "name": "jalrakshak-ews",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "mock": "node scripts/mock-server.js",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^4.2.1",
+    "recharts": "^2.10.3",
+    "three": "^0.160.0",
+    "@react-three/fiber": "^8.15.14",
+    "@react-three/drei": "^9.96.1",
+    "gsap": "^3.12.5",
+    "@gsap/react": "^2.1.0",
+    "lucide-react": "^0.303.0",
+    "date-fns": "^3.0.6",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@types/leaflet": "^1.9.8",
+    "@types/three": "^0.160.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.8",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "vitest": "^1.1.0",
+    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.1.5",
+    "jsdom": "^23.0.1",
+    "ws": "^8.16.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
